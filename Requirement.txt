@@ -1,0 +1,9 @@
+sqlite3
+pandas 
+numpy
+matplotlib
+seaborn
+scikitlearn
+logisticRegression
+RandomForest
+PowerBI

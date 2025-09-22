@@ -1,0 +1,41 @@
+2025-08-24 10:39:46,143 - ERROR - No such comm target registered: jupyter.widget.control
+2025-08-24 10:39:46,157 - WARNING - No such comm: a5ef582f-4a89-432e-866a-c7d960e26c98
+2025-08-24 10:39:46,158 - DEBUG - Current comms: []
+2025-08-24 10:40:44,233 - ERROR - No such comm target registered: jupyter.widget.control
+2025-08-24 10:40:44,238 - WARNING - No such comm: f8fc8b47-bf58-4d5a-b1f4-ea61bfa28b7d
+2025-08-24 10:40:44,239 - DEBUG - Current comms: []
+2025-08-24 10:40:53,065 - ERROR - No such comm target registered: jupyter.widget.control
+2025-08-24 10:40:53,069 - WARNING - No such comm: 7ad2c149-6da3-49c6-b284-6b70e85384aa
+2025-08-24 10:40:53,069 - DEBUG - Current comms: []
+2025-08-24 10:41:01,695 - ERROR - No such comm target registered: jupyter.widget.control
+2025-08-24 10:41:01,702 - WARNING - No such comm: 0ffb08e3-8df9-417a-97f1-79a31ecfa6af
+2025-08-24 10:41:01,703 - DEBUG - Current comms: []
+2025-08-24 10:41:26,794 - ERROR - No such comm target registered: jupyter.widget.control
+2025-08-24 10:41:26,797 - WARNING - No such comm: cfb930ef-e020-42ae-894a-f1240c397ba9
+2025-08-24 10:41:26,798 - DEBUG - Current comms: []
+2025-08-24 11:07:16,767 - INFO - \U0001f4e5 Loading file: fraud\credit_card_transactions.csv
+2025-08-24 11:08:04,550 - INFO - \u2705 Successfully ingested credit_card_transactions into database
+2025-08-24 11:08:04,551 - INFO - \U0001f4e5 Loading file: fraud\fraudTest.csv
+2025-08-24 11:08:24,136 - INFO - \u2705 Successfully ingested fraudTest into database
+2025-08-24 11:08:24,136 - INFO - \U0001f4e5 Loading file: fraud\fraudTrain.csv
+2025-08-24 11:09:08,892 - INFO - \u2705 Successfully ingested fraudTrain into database
+2025-08-24 11:09:08,892 - INFO - -------------- Ingestion Complete --------------
+2025-08-24 11:09:08,892 - INFO - \u23f1 Total Time Taken: 1.87 minutes
+2025-08-24 12:30:52,180 - ERROR - No such comm target registered: jupyter.widget.control
+2025-08-24 12:30:52,186 - WARNING - No such comm: 55bae106-cf41-4cac-b79d-1d0ff4bd596a
+2025-08-24 12:30:52,187 - DEBUG - Current comms: []
+2025-08-24 16:09:55,569 - ERROR - No such comm target registered: jupyter.widget.control
+2025-08-24 16:09:55,573 - WARNING - No such comm: d14b409a-54f8-4459-ac9b-dd9d21f81965
+2025-08-24 16:09:55,574 - DEBUG - Current comms: []
+2025-08-24 16:31:28,543 - ERROR - No such comm target registered: jupyter.widget.control
+2025-08-24 16:31:28,641 - WARNING - No such comm: 6c302e73-b872-470b-9144-6e44b9e41c4e
+2025-08-24 16:31:28,645 - DEBUG - Current comms: []
+2025-08-24 16:34:57,624 - ERROR - No such comm target registered: jupyter.widget.control
+2025-08-24 16:34:57,667 - WARNING - No such comm: 8db7b3f9-2af9-42e3-8f33-e196a469c219
+2025-08-24 16:34:57,668 - DEBUG - Current comms: []
+2025-08-24 17:28:35,749 - ERROR - No such comm target registered: jupyter.widget.control
+2025-08-24 17:28:35,776 - WARNING - No such comm: 61d3cc61-2606-4cc4-b673-24f0abbf502b
+2025-08-24 17:28:35,779 - DEBUG - Current comms: []
+2025-08-25 06:49:17,304 - ERROR - No such comm target registered: jupyter.widget.control
+2025-08-25 06:49:17,310 - WARNING - No such comm: 24736b32-725d-49a7-8127-535a6bc2c37d
+2025-08-25 06:49:17,310 - DEBUG - Current comms: []

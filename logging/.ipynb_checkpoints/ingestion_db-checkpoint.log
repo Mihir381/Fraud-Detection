@@ -1,0 +1,15 @@
+2025-08-24 10:39:46,143 - ERROR - No such comm target registered: jupyter.widget.control
+2025-08-24 10:39:46,157 - WARNING - No such comm: a5ef582f-4a89-432e-866a-c7d960e26c98
+2025-08-24 10:39:46,158 - DEBUG - Current comms: []
+2025-08-24 10:40:44,233 - ERROR - No such comm target registered: jupyter.widget.control
+2025-08-24 10:40:44,238 - WARNING - No such comm: f8fc8b47-bf58-4d5a-b1f4-ea61bfa28b7d
+2025-08-24 10:40:44,239 - DEBUG - Current comms: []
+2025-08-24 10:40:53,065 - ERROR - No such comm target registered: jupyter.widget.control
+2025-08-24 10:40:53,069 - WARNING - No such comm: 7ad2c149-6da3-49c6-b284-6b70e85384aa
+2025-08-24 10:40:53,069 - DEBUG - Current comms: []
+2025-08-24 10:41:01,695 - ERROR - No such comm target registered: jupyter.widget.control
+2025-08-24 10:41:01,702 - WARNING - No such comm: 0ffb08e3-8df9-417a-97f1-79a31ecfa6af
+2025-08-24 10:41:01,703 - DEBUG - Current comms: []
+2025-08-24 10:41:26,794 - ERROR - No such comm target registered: jupyter.widget.control
+2025-08-24 10:41:26,797 - WARNING - No such comm: cfb930ef-e020-42ae-894a-f1240c397ba9
+2025-08-24 10:41:26,798 - DEBUG - Current comms: []
