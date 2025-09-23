@@ -1,9 +1,11 @@
-sqlite3
-pandas 
+pandas
 numpy
 matplotlib
 seaborn
-scikitlearn
-logisticRegression
-RandomForest
-PowerBI
+scikit-learn
+jupyter
+imbalanced-learn
+joblib
+reportlab
+sqlalchemy
+
